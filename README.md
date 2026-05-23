@@ -8,10 +8,10 @@ Este documento detalla los pasos seguidos para configurar un entorno de Intelige
 Para garantizar la velocidad de carga de los modelos, la IA se instaló de forma nativa en la unidad de estado sólido (SSD).
 
 1. **Instalación de Ollama:**  
-   Se abrió PowerShell como Administrador y se descargó el software oficial mediante el comando:
-   ```powershell
+Se abrió PowerShell como Administrador y se descargó el software oficial mediante el comando:
+Powershell
    
-irm https://ollama.com/install.ps1 | iex
+   irm https://ollama.com/install.ps1 | iex
 
 2. **Descarga de Modelos Multimodales (Texto/Imagen):**  
    Se descargar modelos AI locales
